@@ -1,0 +1,48 @@
+# 📩 Contact Form System (EmailJS + Cloudflare Turnstile + React)
+
+A modern, secure contact form system built with **React + Vite**, using **EmailJS for email delivery** and **Cloudflare Turnstile for anti-bot protection**.
+
+This setup allows you to build a **backend-free, production-ready contact system** for portfolios or web apps.
+
+---
+
+# 🚀 Features
+
+- 📧 Send emails without backend (EmailJS)
+- 🤖 Anti-bot protection (Cloudflare Turnstile)
+- 🔐 Secure environment variables (.env)
+- ⚡ Fast React + Vite setup
+- 🎯 Disabled submit until verification
+- 💬 Toast notifications
+- 📱 Responsive UI
+
+---
+
+# 🧠 Tech Stack
+
+- React (Vite)
+- TypeScript (optional)
+- EmailJS
+- Cloudflare Turnstile
+- React Hot Toast
+- Framer Motion
+
+---
+
+# 📧 1. EmailJS Setup
+
+## Create Account
+👉 https://www.emailjs.com
+
+---
+
+## Add Email Service
+
+Dashboard → Email Services → Add Service
+
+Examples:
+- Gmail
+- Outlook
+- SMTP
+
+You will get:
